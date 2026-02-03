@@ -1,0 +1,9 @@
+[package]
+name = "rust-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+clap = {version = "4.5.56", features = ["cargo"]}
